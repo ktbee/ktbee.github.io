@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  Claude is a Creep 
+tags: [cybersecurity, ai]
 ---
 
 

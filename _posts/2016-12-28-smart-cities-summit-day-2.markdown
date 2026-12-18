@@ -2,10 +2,7 @@
 layout: post
 title: 'Smart Cities Summit: Day 2'
 date: '2016-12-28 15:53:12'
-tags:
-- smart-cities-summit-2016
-- iot
-- smart-city
+tags: [events]
 ---
 
 ### <i markdown="1">Part 2 in [a series](https://blog.katiebroida.com/tag/smart-cities-summit-2016/) on the recent Smart Cities Summit in Boston</i>

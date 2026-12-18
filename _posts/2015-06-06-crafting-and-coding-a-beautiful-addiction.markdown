@@ -2,8 +2,7 @@
 layout: post
 title: Crafting and coding
 date: '2015-06-06 16:00:00'
-tags:
-- code
+tags: [crafting]
 ---
 
 ## A beautiful addiction

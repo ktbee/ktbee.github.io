@@ -2,8 +2,7 @@
 layout: post
 title: Exploring the dis/u/topia in our media landscape
 date: '2018-01-29 04:27:59'
-tags:
-- code
+tags: [web-dev]
 ---
 
 I've been working on a fun JavaScript art project lately that I've been calling [Youtopia](http://youtopia.world). It's my interpretation of how someone living in the 80s would picture our mediascape if someone described the internet to them. How would a 1980’s dweller visualize the ability to watch as much media as you want, whenever you want? 

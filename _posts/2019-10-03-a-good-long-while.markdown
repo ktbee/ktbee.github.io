@@ -1,6 +1,7 @@
 ---
 layout: post
 title: It's been a good, long while
+tags: [crafting, updates]
 ---
 
 I will keep this one brief since I'm not a fan of meta posts, ie blogging about blogging, ie "I'm sorry I haven't posted in a while." I thought instead I would share some coding and crafting highlights since the last time I was writing regularily.

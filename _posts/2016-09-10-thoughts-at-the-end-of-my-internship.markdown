@@ -2,10 +2,7 @@
 layout: post
 title: It's over already?! A few thoughts at the end of my internship
 date: '2016-09-10 21:49:00'
-tags:
-- mozilla
-- code
-- outreachy
+tags: [open-source]
 ---
 
 I can't believe the summer has already ended! Seems like the old adage is true: time flies when you're debugging code.

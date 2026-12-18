@@ -2,10 +2,7 @@
 layout: post
 title: Removing a broken, embedded wood screw
 date: '2016-11-29 17:46:31'
-tags:
-- crafts
-- woodworking
-- furniture
+tags: [crafting]
 ---
 
 I know I claim that this is also a crafting blog, and I'm finally making good on that promise. This post goes into how I fixed a screw that broke off below the surface of the wood I was drilling into. This break happened during the final stretch of a trunk I was making, all that was left was installing the hardware. I was installing hinges with the test screws that came with it, and I must have made the pilot hole too small because the screw broke during the final few turns I made, even though I was screwing it in by hand. 

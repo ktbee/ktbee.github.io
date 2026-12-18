@@ -1,6 +1,7 @@
 ---
 layout: post
 title:  AI Only Somewhat Helpful in Cyber Competitions 
+tags: [cybersecurity, ai]
 ---
 
 <style>

@@ -2,10 +2,7 @@
 layout: post
 title: Formating Firefox's VisualElementsManifest file
 date: '2016-07-28 22:20:16'
-tags:
-- code
-- mozilla
-- windows10
+tags: [open-source]
 ---
 
 ### <i markdown="1">Part 2 in [a series](http://blog.katiebroida.com/tag/windows10/) on improving Firefox's Windows 10 start menu tile</i>

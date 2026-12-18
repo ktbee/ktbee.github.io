@@ -2,10 +2,7 @@
 layout: post
 title: Getting started contributing to Firefox
 date: '2016-05-20 22:21:00'
-tags:
-- code
-- outreachy
-- mozilla
+tags: [open-source]
 ---
 
 This summer I'm excited to say that I will doing an internship with Mozilla through [Outreachy](https://www.gnome.org/outreachy/). I will be fixing small UI bugs in Firefox to make the user experience smoother and hopefully more pleasant. 

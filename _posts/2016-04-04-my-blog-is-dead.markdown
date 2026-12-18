@@ -2,6 +2,7 @@
 layout: post
 title: My blog is dead. Long live my blog.
 date: '2016-04-04 20:00:00'
+tags: [updates]
 ---
 
 Lately I've been thinking a lot about how I write my blog and what content I find myself gravitating to online. I've realized that if I were me, I wouldn't be that interested in vacation blog posts and recipe write ups unless I was reading a blog that was solely dedicated to those topics. I like to know what I'm getting when I subscribe, and a jumble of topics isn't that appealing. 
