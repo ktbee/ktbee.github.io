@@ -2,10 +2,7 @@
 layout: post
 title: Eureka! We sort of got it
 date: '2016-08-19 16:32:38'
-tags:
-- code
-- mozilla
-- windows10
+tags: [open-source]
 ---
 
 ### <i markdown="1">Part 4 in [a series](http://blog.katiebroida.com/tag/windows10/) on improving Firefox's Windows 10 start menu tile</i>

@@ -2,9 +2,7 @@
 layout: post
 title: Creating a Zoom Indicator for Firefox
 date: '2016-09-27 02:15:39'
-tags:
-- mozilla
-- code
+tags: [open-source]
 ---
 
 Don't be fooled by my previous posts, I didn't just work on [Windows 10 bugs](http://blog.katiebroida.com/tag/windows10/)  during my Firefox internship! I also created a button that shows a page's zoom level in Firefox if it's not set to the default (100%). In this post I'll walk through why Firefox needs a zoom indicator and some highlights of the build process. 

@@ -2,8 +2,7 @@
 layout: post
 title: '"Restarting a Ghost blog in production" or "an exercise in rubber ducking"'
 date: '2016-10-28 17:06:17'
-tags:
-- code
+tags: [web-dev]
 ---
 
 [SPOILER ALERT] <br>

@@ -2,10 +2,7 @@
 layout: post
 title: Adding hidpi images to Firefox's Windows 10 start tile and a dead end
 date: '2016-08-11 13:52:05'
-tags:
-- mozilla
-- code
-- windows10
+tags: [open-source]
 ---
 
 ### <i markdown="1">Part 3 in [a series](http://blog.katiebroida.com/tag/windows10/) on improving Firefox's Windows 10 start menu tile</i>

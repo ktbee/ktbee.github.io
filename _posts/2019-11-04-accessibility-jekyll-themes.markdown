@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Hacking for Accessibility
+tags: [web-dev]
 ---
 
 ![Hacktoberfest logo]({{site.url}}/assets/images/2019/10/hacktoberfest.jpg)

@@ -2,9 +2,7 @@
 layout: post
 title: 'T.A.R.D.I.S.: Talking About Recent Discoveries I''ve Seen'
 date: '2016-06-21 20:58:00'
-tags:
-- mozilla
-- code
+tags: [open-source, events]
 ---
 
 ### My experience at Mozilla's All Hands meeting in London

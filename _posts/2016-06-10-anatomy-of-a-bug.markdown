@@ -2,9 +2,7 @@
 layout: post
 title: Anatomy of a bug
 date: '2016-06-10 14:40:43'
-tags:
-- code
-- mozilla
+tags: [open-source]
 ---
 
 ![Anatomy of a bug](/assets/images/2016/06/anatomy-of-a-bug-web.jpg)

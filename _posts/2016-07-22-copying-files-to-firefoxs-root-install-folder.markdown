@@ -2,10 +2,7 @@
 layout: post
 title: Copying files to Firefox's root install folder
 date: '2016-07-22 00:05:19'
-tags:
-- code
-- mozilla
-- windows10
+tags: [open-source]
 ---
 
 ### <i markdown="1">Part 1 in [a series](http://blog.katiebroida.com/tag/windows10/) on improving Firefox's Windows 10 start menu tile</i>

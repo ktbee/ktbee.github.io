@@ -2,6 +2,7 @@
 layout: post
 title: Projects
 date: '2016-10-13 21:57:42'
+tags: [updates, web-dev]
 ---
 
 I've always got something in the works! Below are some descriptions of what I'm working on currently. 

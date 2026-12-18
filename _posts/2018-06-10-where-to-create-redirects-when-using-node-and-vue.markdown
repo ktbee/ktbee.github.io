@@ -2,6 +2,7 @@
 layout: post
 title: Where to handle redirects when using Node and Vue
 date: '2018-06-10 19:17:21'
+tags: [web-dev]
 ---
 
 Recently I've been working on a web app that uses Node as its server and Vue.js in the front, and I found that I had a number of pages that needed their URL changed from something like `example.com/a1` to `example.com/a2`. My first instinct was to take the easiest route (ha) and just add a bunch of redirects to the Vue router to have something like this:

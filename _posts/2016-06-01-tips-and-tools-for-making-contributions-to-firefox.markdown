@@ -2,9 +2,7 @@
 layout: post
 title: Tips and tools for editing Firefox source code
 date: '2016-06-01 21:22:00'
-tags:
-- code
-- mozilla
+tags: [open-source]
 ---
 
 ### Getting started is half the battle

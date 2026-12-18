@@ -2,10 +2,7 @@
 layout: post
 title: Solving some Mercurial mysteries
 date: '2016-07-08 17:04:48'
-tags:
-- mozilla
-- code
-- version-control
+tags: [open-source]
 ---
 
 [**edit 7/12/16:** This post goes through some pretty specific issues I had, but if you're looking for more general information on how Mercurial works and what your workflow should be like, you can check out a fellow Outreachy intern Anjana Vakil's post: [http://vakila.github.io/blog/warming-up-to-mercurial/](http://vakila.github.io/blog/warming-up-to-mercurial/). I found it very helpful!]

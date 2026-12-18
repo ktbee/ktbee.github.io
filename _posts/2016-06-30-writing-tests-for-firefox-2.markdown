@@ -2,9 +2,7 @@
 layout: post
 title: Writing tests for Firefox
 date: '2016-06-30 19:24:12'
-tags:
-- code
-- mozilla
+tags: [open-source]
 ---
 
 Writing unit tests is one part of the software engineering world that I didn't have much experience in before my internship with Mozilla. I knew it was important in theory, but when working on solo projects there always seemed to be another more pressing aspect to work on. Also when I broke my code, I could see it was broken and fix it. Writing a test would just tell me what I already knew, right?

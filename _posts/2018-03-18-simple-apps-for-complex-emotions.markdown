@@ -2,8 +2,7 @@
 layout: post
 title: Simple apps for complex emotions
 date: '2018-03-18 20:01:57'
-tags:
-- code
+tags: [web-dev]
 ---
 
 Recently I made a couple apps with [my friend Emily Theis](http://emilythe.is/) based on podcasts by [WNYC's Death, Sex and Money](https://www.wnycstudios.org/shows/deathsexmoney). This first one is [breakupsurvival.guide](http://breakupsurvival.guide/), which is [based on listener submitted breakup survival suggestions.](https://www.wnycstudios.org/story/cut-loose-breakups-death-sex-money/) Initially all of these suggestions were put together by Death, Sex and Money in a Google Sheet, but Emily noticed there was always other people looking at [this Google Sheet](https://docs.google.com/spreadsheets/d/1M42gLZLANOxXxl9-N2MEYcw0FW9ng2fSRhaLtrMykw0/edit#gid=1875877531) along with her. 

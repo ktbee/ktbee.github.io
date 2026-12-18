@@ -2,10 +2,7 @@
 layout: post
 title: 'Smart Cities Summit: Day 1'
 date: '2016-12-20 18:44:05'
-tags:
-- iot
-- smart-city
-- smart-cities-summit-2016
+tags: [events]
 ---
 
 ### Part 1 in [a series](https://blog.katiebroida.com/tag/smart-cities-summit-2016/) on the recent Smart Cities Summit in Boston
