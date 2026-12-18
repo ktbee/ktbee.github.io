@@ -49,7 +49,8 @@ html {
 
 body {
   color: $text-color;
-  background-color: #fff;
+  /*background-color: #fff;*/
+  background-color: mintcream;
   -webkit-text-size-adjust: 100%;
       -ms-text-size-adjust: 100%;
 }
@@ -606,7 +607,7 @@ a.sidebar-nav-item:focus {
 /* Cyan*/
 .theme-base-cyan .sidebar,
 .theme-base-cyan .sidebar-toggle:active {
-  background-color: #427b56;
+  background-color: #75b5aa;
 }
 
 .theme-base-cyan .container a,
@@ -631,13 +632,15 @@ a.sidebar-nav-item:focus {
 /* Magenta*/
 .theme-base-magenta .sidebar,
 .theme-base-magenta .sidebar-toggle:active {
-  background-color: #aa759f;
+  /*background-color: #aa759f;*/
+  background-color: darkmagenta;
 }
 
 .theme-base-magenta .container a,
 .theme-base-magenta .sidebar-toggle,
 .theme-base-magenta .related-posts li a:hover {
-  color: #aa759f;
+  /*color: #aa759f;*/
+  color: darkmagenta;
 }
 
 /* Brown*/
